@@ -1,0 +1,74 @@
+============================================================
+城市三维社会空间分异类型学  汇总报告 (v3)
+参考：Li et al. (2024) Nature Communications
+============================================================
+
+■ v3 修复说明
+----------------------------------------
+  1. 所有图表 Y 轴标注改为 Δ = Gini_3D − Gini_2D
+  2. robustness_check_7methods.png 各方法虚线阈值独立：
+     M1=全局均值, M2=全局中位数,
+     M3=洲均值均值, M4=洲中位数均值,
+     M5/M6/M7=全局均值（参考线）
+  3. 所有图表底层数据导出至 figures/data/
+
+■ 双版本说明
+----------------------------------------
+  跨年汇总版：每城市1行，基于全期均值，适合结构性分类
+  逐年版    ：每城市×年份1行，阈值逐年计算，适合动态分析
+
+■ 跨年汇总版 — M1 基准结果
+----------------------------------------
+  HG-Reduce     1424 城市  (29.0%)
+  HG-Expand      942 城市  (19.2%)
+  LG-Reduce     1102 城市  (22.4%)
+  LG-Expand     1450 城市  (29.5%)
+
+■ 跨年汇总版 — 各方法分布
+----------------------------------------
+  Global mean                     HG-Reduce:1424  | HG-Expand:942  | LG-Reduce:1102  | LG-Expand:1450
+  Global median                   HG-Reduce:1422  | HG-Expand:1037  | LG-Reduce:1037  | LG-Expand:1422
+  Continent mean                  HG-Reduce:1416  | HG-Expand:934  | LG-Reduce:1107  | LG-Expand:1461
+  Continent median                HG-Reduce:1433  | HG-Expand:1033  | LG-Reduce:1024  | LG-Expand:1428
+  Ward K4                         HG-Reduce:1782  | HG-Expand:1190  | LG-Reduce:0  | LG-Expand:1946
+  K-Means K4                      HG-Reduce:2608  | HG-Expand:0  | LG-Reduce:0  | LG-Expand:2310
+  GMM K4                          HG-Reduce:338  | HG-Expand:3890  | LG-Reduce:690  | LG-Expand:0
+
+■ 跨年汇总版 — 方法间 ARI
+----------------------------------------
+  M1 vs M2    ARI=0.9177  NMI=0.8962
+  M3 vs M4    ARI=0.8884  NMI=0.8597
+  M1 vs M3    ARI=0.8879  NMI=0.8496
+  M2 vs M3    ARI=0.8520  NMI=0.8229
+  M1 vs M4    ARI=0.8519  NMI=0.8150
+  M2 vs M4    ARI=0.8461  NMI=0.8074
+  M5 vs M6    ARI=0.3153  NMI=0.2678
+  M1 vs M6    ARI=0.2750  NMI=0.2942
+  M2 vs M6    ARI=0.2713  NMI=0.2904
+  M3 vs M6    ARI=0.2692  NMI=0.2839
+  M4 vs M6    ARI=0.2690  NMI=0.2816
+  M2 vs M5    ARI=0.2187  NMI=0.2186
+  M1 vs M5    ARI=0.2154  NMI=0.2142
+  M3 vs M5    ARI=0.2111  NMI=0.2100
+  M4 vs M5    ARI=0.2109  NMI=0.2105
+  M6 vs M7    ARI=0.0694  NMI=0.1764
+  M5 vs M7    ARI=0.0644  NMI=0.1882
+  M2 vs M7    ARI=0.0454  NMI=0.1328
+  M4 vs M7    ARI=0.0435  NMI=0.1309
+  M1 vs M7    ARI=0.0400  NMI=0.1267
+  M3 vs M7    ARI=0.0384  NMI=0.1251
+
+■ 逐年版 — M1 年份分布
+----------------------------------------
+  2000  HG-Reduce:1096  HG-Expand:721  LG-Reduce:857  LG-Expand:1261
+  2005  HG-Reduce:1163  HG-Expand:671  LG-Reduce:824  LG-Expand:1296
+  2010  HG-Reduce:1144  HG-Expand:719  LG-Reduce:757  LG-Expand:1360
+  2015  HG-Reduce:1157  HG-Expand:698  LG-Reduce:841  LG-Expand:1329
+  2020  HG-Reduce:1308  HG-Expand:848  LG-Reduce:878  LG-Expand:1423
+
+■ 一致性统计
+----------------------------------------
+  跨年汇总版  均值=0.7481  完全一致=43/4918
+  逐年版      均值=0.7909  完全一致=5656/20351
+
+输出目录：F:\output\_typology

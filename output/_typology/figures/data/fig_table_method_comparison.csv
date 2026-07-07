@@ -1,0 +1,8 @@
+﻿Method,Description,ARI_vs_M1,HG-Reduce_n,HG-Reduce_pct,HG-Expand_n,HG-Expand_pct,LG-Reduce_n,LG-Reduce_pct,LG-Expand_n,LG-Expand_pct,Total_n
+M1,Global mean threshold (baseline),1.0,1424,29.0,942,19.2,1102,22.4,1450,29.5,4918
+M2,Global median threshold,0.9177,1422,28.9,1037,21.1,1037,21.1,1422,28.9,4918
+M3,Continent-level mean threshold,0.8879,1416,28.8,934,19.0,1107,22.5,1461,29.7,4918
+M4,Continent-level median threshold,0.8519,1433,29.1,1033,21.0,1024,20.8,1428,29.0,4918
+M5,"Hierarchical clustering (Ward linkage, K=4)",0.2154,1782,36.2,1190,24.2,0,0.0,1946,39.6,4918
+M6,K-Means clustering (K=4),0.275,2608,53.0,0,0.0,0,0.0,2310,47.0,4918
+M7,Gaussian Mixture Model (K=4),0.04,338,6.9,3890,79.1,690,14.0,0,0.0,4918

@@ -1,0 +1,731 @@
+city,reason,step,timestamp
+Cyprus,GADM ADM_2 未找到 GID_0 对应记录（ISO2=CY）,gadm_lookup,2026-03-26 20:11:03
+Lesotho,GADM ADM_2 未找到 GID_0 对应记录（ISO2=LS）,gadm_lookup,2026-03-26 21:21:13
+Médina Yoro Foula,无法解析城市坐标：'Médina Yoro Foula',scan_geocode,2026-03-27 16:00:36
+"Armagh City, Banbridge and Craig","无法解析城市坐标：'Armagh City, Banbridge and Craig'",scan_geocode,2026-03-27 16:00:45
+North Lanarkshire,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-03-27 16:02:02
+North Tyneside,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=North+Tyneside&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-03-27 16:02:12
+Antigua,GADM ADM_2 未找到 GID_0 对应记录（ISO2=AG）,gadm_lookup,2026-03-27 16:09:53
+Ambedkar Nagar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ambedkar+Nagar&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-03-27 16:10:30
+Pashchim Medinipur,无法解析城市坐标：'Pashchim Medinipur',scan_geocode,2026-03-27 16:10:54
+Purbi Singhbhum,无法解析城市坐标：'Purbi Singhbhum',scan_geocode,2026-03-27 16:10:57
+Sant Ravi Das Nagar,无法解析城市坐标：'Sant Ravi Das Nagar',scan_geocode,2026-03-27 16:11:06
+AG,GADM ADM_2 未找到 GID_0 对应记录（ISO2=AG）,gadm_lookup,2026-03-27 16:11:57
+Börtala Mongol,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=B%C3%B6rtala+Mongol&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-03-27 16:12:07
+Antigua and Barbuda,GADM ADM_2 未找到 GID_0 对应记录（ISO2=AG）,gadm_lookup,2026-03-27 16:13:34
+Camaguey,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Camaguey&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",geocode_city,2026-03-27 16:27:25
+Santiago_de_Cuba,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Santiago+de+Cuba&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",geocode_city,2026-03-27 16:28:45
+Jamaica,GADM ADM_2 未找到 GID_0 对应记录（ISO2=JM）,gadm_lookup,2026-03-27 17:20:06
+Peru；Colombia；Morocco,pycountry 无法解析国家名,country_lookup,2026-03-28 02:01:58
+Baradero,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:27:45
+Chivilcoy,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:28:35
+Leandro N. Alem,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:30:26
+Magdalena,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:30:42
+Pergamino,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:31:37
+San Cayetano,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:32:20
+Paclín,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:34:28
+Biedma,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:35:35
+Rió Segundo,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:36:44
+Esquina,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:37:35
+Itatí,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:37:43
+Islas del Ibicuy,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:38:29
+Rosario Vera Peñaloza,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:41:23
+Candelaria,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:42:06
+Los Lagos,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:43:19
+Pehuenches,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:43:27
+Valcheta,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:44:16
+Alberdi,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:46:40
+Daniel Campos,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:50:50
+Porto Walter,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:52:38
+Delmiro Gouveia,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 00:54:39
+Aiquara,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:00:27
+Eunápolis,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:04:46
+Governador Mangabeira,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:05:23
+Guajeru,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:05:28
+Ibirataia,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:06:07
+Iuiu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:08:25
+Pau Brasil,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:11:43
+Rio Real,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:13:45
+São Gabriel,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:14:55
+Terra Nova,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:16:26
+Ubatã,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:16:55
+Crato,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:19:37
+Groaíras,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:20:27
+Guaraciaba do Norte,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:20:34
+Madalena,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:22:14
+Bom Jesus de Goiás,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:30:02
+Caturaí,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:31:01
+Diorama,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:31:48
+Jaupaci,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:33:27
+Niquelândia,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:34:30
+Anajatuba,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:38:12
+Apicum-Açu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:38:31
+Cajari,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:39:57
+Carolina,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:40:09
+Codó,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:40:34
+Governador Newton Bello,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:41:32
+Lagoa Grande do Maranhão,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:42:29
+Paço do Lumiar,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:43:38
+Penalva,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:44:11
+Pirapemas,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:44:28
+São Francisco do Brejão,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:46:00
+São Francisco do Maranhão,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:46:05
+São Luís Gonzaga do Maranhão,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:46:39
+Figueirão,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:49:08
+Japorã,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:49:30
+Sidrolândia,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:50:50
+Castanheira,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:52:25
+Denise,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:53:08
+Marcelândia,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:54:34
+Poconé,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:55:56
+Salto do Céu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:56:43
+Santo Afonso,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:56:54
+São José dos Quatro Marcos,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:57:22
+Abaeté,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:58:09
+Alfenas,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 01:59:05
+Araguari,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:00:19
+Bela Vista de Minas,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:01:25
+Conceição da Aparecida,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:05:32
+Fruta de Leite,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:09:08
+Jaguaraçu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:12:05
+Limeira do Oeste,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:13:40
+Pirajuba,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:18:46
+Rio Acima,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:20:13
+São Sebastião do Rio Preto,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:23:56
+Vargem Grande do Rio Pardo,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:26:40
+Água Azul do Norte,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:27:44
+Bagre,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:28:05
+Bom Jesus do Tocantins,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:28:19
+Jacundá,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:29:52
+Muaná,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:30:29
+Junco do Seridó,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:36:01
+Serraria,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:39:09
+Soledade,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:39:20
+Roncador,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:48:19
+São João do Caiuá,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:49:14
+Paudalho,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:54:06
+Saloá,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:54:38
+Milton Brandão,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 02:59:31
+Pavussu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:00:25
+São Francisco do Oeste,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:07:56
+Boa Vista das Missões,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:10:18
+Ernestina,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:13:32
+Esteio,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:13:49
+Lindolfo Collor,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:16:11
+Itapira,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:39:43
+Itirapina,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:40:25
+Lagoinha,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:41:22
+Mombuca,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:42:49
+Patrocínio Paulista,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:44:24
+Pradópolis,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:45:56
+Silveiras,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:49:22
+Sumaré,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:49:35
+Tabapuã,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:49:46
+Taiaçu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:50:01
+Riachão do Dantas,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:53:55
+Simão Dias,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:54:19
+Caseara,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 03:55:53
+Sucre,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:10:26
+Villavicencio,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:18:33
+Gualmatán,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:19:22
+Pupiales,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:19:56
+Tumaco,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:20:27
+Gramalote,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:21:08
+Filandia,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:22:36
+Encino,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:24:01
+Zapatoca,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:25:57
+Alvarado,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:26:59
+Ortega,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:28:02
+Piedras,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:28:20
+Cuenca,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:30:27
+Guachapala,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:30:35
+Atahualpa,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:32:12
+El Guabo,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:32:27
+Las Lajas,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:32:34
+Portovelo,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:32:46
+Klein Pouderoyen / Best,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:38:40
+Punceres,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 04:59:09
+Mistelbach,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:03:58
+Pruzhany,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:06:31
+Rechytsa,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:07:22
+Tkon,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:33:33
+Vir,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:33:39
+Pisarovina,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:34:36
+Jičín,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:35:51
+Rychnov nad Kněžnou,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:35:58
+Frederikssund,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:38:54
+Gladsaxe,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:39:03
+Tårnby,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:39:34
+Odder,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:40:05
+Brønderslev,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:40:31
+Mariagerfjord,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:40:50
+Kärdla,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:43:11
+Alajõe,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:43:25
+Albu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:44:20
+Kihnu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:46:12
+Varbla,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:46:48
+Rapla,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:47:43
+Laimjala,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:47:58
+Nõo,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:48:56
+Karula,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 05:49:28
+Tullow,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:14:33
+Tipperary-Cahir-Cashel,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:17:54
+Arklow,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:18:47
+Venezia,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:22:15
+Skuodo,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:24:37
+Mažeikių,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:25:21
+Ignalinos,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:25:32
+Tas-Sliema,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:27:02
+Gudja,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:27:58
+Ħamrun,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:28:30
+Sîngerei,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:30:35
+Skodje,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:48:50
+Inderøy,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:49:42
+Steigen,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:51:34
+Lillehammer,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:52:16
+Vang,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:52:47
+Eigersund,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:53:01
+Sauda,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:53:36
+Stavanger,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:53:45
+Tysvær,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:53:56
+Sørreisa,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:57:23
+Tranøy,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:57:32
+Sirdal,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:58:13
+Polkowice,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 06:59:44
+Wrocław,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:00:08
+Hrubieszów,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:02:19
+Strzelce-Drezdenko,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:03:42
+Tarnów,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:04:59
+Sławno,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:12:32
+Mêda,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:16:39
+Caminha,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:19:33
+Sabrosa,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:20:02
+Gura Vaii,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:29:20
+Copacel,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:32:02
+Silivasu De Campie,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:35:40
+Cotusca,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:36:33
+Ibanesti,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:37:21
+Bozioru,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:41:47
+Chiojdu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:42:29
+Podgoria,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:43:37
+Ileana,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:45:08
+Eftimie Murgu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:46:52
+Gradinari,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:47:14
+Socol,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:48:05
+Targu Secuiesc,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:53:09
+Turia,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:53:15
+Castranova,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 07:56:22
+Crevedia Mare,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:00:15
+Musetesti,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:02:35
+Batrana,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:05:19
+Corbeanca,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:12:24
+Barsana,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:13:47
+Cicarlau,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:14:21
+Ieud,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:14:40
+Viseu De Jos,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:15:50
+Balta,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:16:06
+Obarsia-closani,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:17:08
+Orsova,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:17:17
+Voloiac,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:18:02
+Bodesti,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:21:26
+Romani,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:23:06
+Roznov,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:23:11
+Tarcau,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:23:28
+Tasca,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:23:35
+Bucinisu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:24:22
+Carlogani,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:24:29
+Farcasele,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:25:04
+Nicolae Titulescu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:25:29
+Redea,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:26:04
+Baicoi,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:27:17
+Colceag,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:27:53
+Dorolt,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:32:54
+Bruiu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:34:31
+Sadu,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:35:26
+Sura Mica,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:36:04
+Vicovu De Sus,反查国家失败，已使用 Unknown 目录，请手工填写 country 列,reverse_geocode,2026-03-30 08:38:51
+Ivory Coast,pycountry 无法解析国家名,country_lookup,2026-03-30 17:13:22
+Aruba,GADM ADM_2 未找到 GID_0 对应记录（ISO2=AW）,gadm_lookup,2026-04-02 20:56:23
+Abou El Hassen,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Abou+El+Hassen&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 20:56:39
+Ain Abessa,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ain+Abessa&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 20:56:53
+Ain Abid,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ain+Abid&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 20:56:58
+Ain Adden,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ain+Adden&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 20:57:03
+Ain Arnat,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ain+Arnat&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 20:57:08
+Ain Azel,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 20:57:23
+Ain Beida Harriche,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ain+Beida+Harriche&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 20:57:38
+Ain Ben Beida,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ain+Ben+Beida&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 20:57:43
+Ain Bouihi,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ain+Bouihi&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 20:58:15
+Ain Bouziane,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ain+Bouziane&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 20:58:20
+Ain Djasser,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 20:58:44
+Ain El Arbaa,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ain+El+Arbaa&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 20:58:49
+Ben Azzouz,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ben+Azzouz&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:09:07
+Ben Badis,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ben+Badis&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:09:12
+Ben Chicao,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ben+Chicao&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:09:17
+Ben Daoud,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ben+Daoud&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:09:26
+Ben M'Hidi,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ben+M%27Hidi&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:09:39
+Benaicha Chelia,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:10:15
+Beni Aissi,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Beni+Aissi&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:10:20
+Beni Bechir,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:10:45
+Beni Chaib,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:11:04
+Beni Dergoun,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Beni+Dergoun&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:11:22
+Beni Foudala El Hakania,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Beni+Foudala+El+Hakania&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:11:34
+Beni Khellad,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:12:18
+Beni Lahcene,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:12:33
+Beni Ouarsous,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:13:00
+Beni Rached,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:13:23
+Beni Saf,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Beni+Saf&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:13:28
+Beni Snous,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Beni+Snous&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:13:44
+Benyahia Abderrahmane,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Benyahia+Abderrahmane&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:14:18
+Bin El Ouiden,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bin+El+Ouiden&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:14:29
+Bir Chouhada,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bir+Chouhada&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:14:38
+Bir El Ater,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:14:57
+Bir El Djir,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bir+El+Djir&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:15:02
+Bir Foda,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bir+Foda&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:15:07
+Bir Haddada,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bir+Haddada&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:15:21
+Bir Mokkadem,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bir+Mokkadem&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:15:29
+Bordj Ben Azzouz,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bordj+Ben+Azzouz&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:15:37
+Bordj Menaiel,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bordj+Menaiel&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:16:04
+Bordj Sebbat,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bordj+Sebbat&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:16:14
+Bou Zedjar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:16:52
+Boudjebaa El Bordj,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Boudjebaa+El+Bordj&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:16:59
+Boudouaou El Bahri,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Boudouaou+El+Bahri&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:17:08
+Boussif Ouled Askeur,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:17:35
+Chaabet El Ham,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:17:52
+Chabet El Ameur,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Chabet+El+Ameur&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:17:57
+Deux Bassins,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Deux+Bassins&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:18:44
+Djasr Kasentina,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Djasr+Kasentina&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:18:56
+Djendel Saadi Mohamed,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Djendel+Saadi+Mohamed&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:19:39
+Draa El Caid,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:20:01
+Draa Smar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Draa+Smar&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:20:11
+El Achour,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:20:45
+El Adjiba,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:21:00
+El Aioun,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Aioun&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:21:05
+El Amra,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Amra&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:21:15
+El Amria,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Amria&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:21:20
+El Ancer,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Ancer&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:21:25
+El Ançar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+An%C3%A7ar&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:21:35
+El Aouana,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Aouana&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:21:40
+El Asnam,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Asnam&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:21:48
+El Assafia,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:22:03
+El Attaf,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Attaf&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:22:09
+El Atteuf,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Atteuf&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:22:14
+El Bayadh,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Bayadh&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:22:19
+El Biod,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:22:37
+El Bordj,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Bordj&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:22:42
+El Braya,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Braya&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:22:52
+El Djazia,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Djazia&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:23:03
+El Fedjoudj,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Fedjoudj&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:23:11
+El Fehoul,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:23:33
+El Feidh,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Feidh&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:23:38
+El Ghicha,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:24:01
+El Ghrous,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Ghrous&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:24:11
+El Guedid,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:24:29
+El Hacaiba,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:25:03
+El Hachem,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Hachem&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:25:08
+El Hachimia,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:25:23
+El Hadaiek,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Hadaiek&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:25:28
+El Idrissia,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:26:42
+El Kerma,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:27:27
+El Khroub,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:28:02
+El Kouif,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Kouif&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:28:07
+El Kseur,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Kseur&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:28:12
+El M'Ghair,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:28:28
+El M'Hir,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+M%27Hir&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:28:33
+El Madher,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Madher&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:28:38
+El Mahmal,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Mahmal&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:28:43
+El Malabiodh,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Malabiodh&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:28:53
+El Matmar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:29:22
+El Matmor,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:29:37
+El Menaouer,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Menaouer&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:29:48
+El Tarf,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Tarf&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:30:30
+Foum Toub,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Foum+Toub&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:30:49
+Hadjera Zerga,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Hadjera+Zerga&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:31:20
+Hadjret Ennous,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Hadjret+Ennous&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:31:25
+Hamma Bouziane,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Hamma+Bouziane&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:31:37
+Hammam Guergour,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Hammam+Guergour&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:31:59
+Hassani Abdelkrim,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Hassani+Abdelkrim&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:32:45
+Hassi Bounif,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:33:09
+Hassi El Ghella,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:33:32
+Hassi Fedoul,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Hassi+Fedoul&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:33:37
+Hassi Khalifa,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Hassi+Khalifa&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:33:42
+Hassi Mefsoukh,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Hassi+Mefsoukh&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:33:49
+Khemis El Khechna,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Khemis+El+Khechna&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:34:23
+Ksar Bellezma,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ksar+Bellezma&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:34:36
+Ksar El Abtal,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ksar+El+Abtal&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:34:43
+Ksar Hirane,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ksar+Hirane&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:34:52
+Medjaz Ammar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Medjaz+Ammar&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:35:14
+Merdja Sidi Abed,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Merdja+Sidi+Abed&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:35:20
+Mers El Kebir,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:35:35
+Mih Ouansa,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Mih+Ouansa&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:35:40
+Mustafa Ben Brahim,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:36:27
+Oued Berkeche,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:36:54
+Oued Cheham,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:37:13
+Oued Chorfa,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:37:28
+Oued El Abtal,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Oued+El+Abtal&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:37:46
+Oued El Aneb,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Oued+El+Aneb&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:38:10
+Oued El Barad,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Oued+El+Barad&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:38:15
+Oued Essalem,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Oued+Essalem&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:38:33
+Oued M'Zi,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:39:14
+Oued Tlelat,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:39:55
+Oued Zhour,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Oued+Zhour&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:40:02
+Ouled Bessem,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ouled+Bessem&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:40:39
+Ouled Brahem,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ouled+Brahem&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:40:54
+Ouled Brahim,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ouled+Brahim&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:40:59
+Ouled Dahmane,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:41:27
+Ouled Derradj,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ouled+Derradj&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:41:37
+Ouled Fadhel,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:41:57
+Ouled Fares,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ouled+Fares&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:42:02
+Ouled Hellal,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:43:07
+Ouled Mimoun,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ouled+Mimoun&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:43:32
+Ouled Rabah,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ouled+Rabah&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:43:55
+Ouled Si Slimane,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ouled+Si+Slimane&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:44:42
+Ouled Sidi Mihoub,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:45:01
+Ouled Yaich,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:45:45
+Oum El Adhaim,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Oum+El+Adhaim&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:46:17
+Oum El Bouaghi,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:46:33
+Ramdane Djamel,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ramdane+Djamel&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:47:05
+Raml Souk,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Raml+Souk&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:47:10
+Ras El Oued,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:47:38
+Safsaf El Ouesra,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Safsaf+El+Ouesra&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:47:45
+Sed Rahal,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sed+Rahal&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:48:08
+Sehala Thaoura,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:48:23
+Si Abdelghani,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Si+Abdelghani&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:48:34
+Sidi Abderrahmane,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Abderrahmane&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:49:09
+Sidi Abed,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Abed&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:49:14
+Sidi Akkacha,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Akkacha&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:49:43
+Sidi Ali Mellal,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Ali+Mellal&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:50:09
+Sidi Amrane,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Amrane&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:50:19
+Sidi Aoun,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Aoun&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:50:24
+Sidi Bakhti,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Bakhti&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:50:32
+Sidi Boubekeur,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Boubekeur&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:50:50
+Sidi Boumediene,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Boumediene&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:50:55
+Sidi Boussaid,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Boussaid&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:51:00
+Sidi Bouzid,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Bouzid&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:51:09
+Sidi Brahim,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Brahim&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:51:14
+Sidi Khelifa,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:52:22
+Sidi Khelil,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:52:39
+Sidi Khettab,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Khettab&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:52:44
+Sidi Lahcene,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Lahcene&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:52:55
+Sidi Makhlouf,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:53:29
+Sidi Rached,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Rached&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:53:51
+Sidi Ziane,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Ziane&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:54:23
+Souk Ahras,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Souk+Ahras&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:54:28
+Souk El Tenine,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Souk+El+Tenine&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:54:42
+Souk Naamane,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:54:57
+Souk Oufella,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:55:12
+Taleb Larbi,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Taleb+Larbi&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:55:36
+Tarik Ibn-Ziad,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Tarik+Ibn-Ziad&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:55:46
+Teniet El Abed,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Teniet+El+Abed&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:55:55
+Theniet El Had,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:56:29
+Tizi N'Tleta,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Tizi+N%27Tleta&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:56:42
+Zaouia El Abidia,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Zaouia+El+Abidia&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:56:59
+Icolo e Bengo,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:57:59
+Kilamba Kiaxi,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Kilamba+Kiaxi&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:58:04
+Belén,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bel%C3%A9n&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:58:44
+Capitán Sarmiento,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:59:15
+Carlos Casares,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Carlos+Casares&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 21:59:20
+Carlos Tejedor,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:59:35
+Castro Barros,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 21:59:53
+Cañuelas,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:00:09
+Chapaleufú,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:00:24
+Constitución,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Constituci%C3%B3n&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:00:38
+Coronel Suárez,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Coronel+Su%C3%A1rez&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:00:45
+Curuzú Cuatiá,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Curuz%C3%BA+Cuati%C3%A1&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:00:54
+Esteban Echeverría,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Esteban+Echeverr%C3%ADa&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:01:05
+Federación,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:01:29
+General Belgrano,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=General+Belgrano&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:02:03
+General Lavalle,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=General+Lavalle&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:02:27
+General Manuel Belgrano,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=General+Manuel+Belgrano&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:02:52
+General Viamonte,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=General+Viamonte&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:03:24
+General Villegas,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:03:41
+Godoy Cruz,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Godoy+Cruz&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:03:46
+Gualeguaychú,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Gualeguaych%C3%BA&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:03:51
+La Capital,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:04:39
+La Matanza,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=La+Matanza&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:04:44
+La Plata,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=La+Plata&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:04:49
+Las Heras,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:05:19
+Oberá,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ober%C3%A1&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:06:28
+Pehuajó,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Pehuaj%C3%B3&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:07:02
+Pomán,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:07:17
+Rió Cuarto,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:07:50
+San Andrés de Giles,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=San+Andr%C3%A9s+de+Giles&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:08:04
+San Antonio,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=San+Antonio&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:08:09
+San Cosme,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=San+Cosme&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:08:39
+San Fernando,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:09:01
+San Isidro,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=San+Isidro&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:09:26
+San Martín,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:09:51
+Santa María,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:10:53
+Santo Tomé,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Santo+Tom%C3%A9&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:10:58
+Silípica,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sil%C3%ADpica&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:11:05
+Tafí Viejo,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:11:31
+Tres Arroyos,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:11:59
+Unión,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:12:18
+Valle Grande,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:12:33
+Valle Viejo,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:12:48
+Veinticinco de Mayo,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Veinticinco+de+Mayo&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:12:54
+Adelaide Hills,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:13:36
+Alice Springs,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Alice+Springs&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:13:41
+Augusta-Margaret River,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:14:00
+Barunga West,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:14:16
+Baw Baw,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:14:33
+Botany Bay,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Botany+Bay&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:14:52
+Cassowary Coast,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Cassowary+Coast&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:15:09
+Central Coast,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Central+Coast&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:15:14
+Chapman Valley,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:15:32
+East Fremantle,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:16:11
+Glen Innes Severn,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Glen+Innes+Severn&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:16:49
+Goulburn Mulwaree,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Goulburn+Mulwaree&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:17:13
+Great Lakes,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Great+Lakes&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:17:18
+Greater Bendigo,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:17:35
+Greater Geelong,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Greater+Geelong&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:17:52
+Hobsons Bay,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Hobsons+Bay&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:18:14
+Loxton Waikerie,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:19:03
+Macedon Ranges,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Macedon+Ranges&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:19:08
+Mid Murray,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Mid+Murray&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:19:27
+Mount Gambier,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Mount+Gambier&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:20:10
+Northern Midlands,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Northern+Midlands&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:20:48
+Norwood Payneham St Peters,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Norwood+Payneham+St+Peters&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:20:53
+Palm Island,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Palm+Island&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:21:02
+Port Augusta,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Port+Augusta&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:21:21
+Port Macquarie-Hastings,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:21:40
+Port Phillip,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Port+Phillip&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:21:45
+Port Stephens,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:22:09
+Richmond Valley,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Richmond+Valley&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:22:19
+South Burnett,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=South+Burnett&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:22:27
+South Perth,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=South+Perth&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:22:34
+Surf Coast,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Surf+Coast&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:22:54
+Upper Hunter,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:23:37
+Wagga Wagga,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:24:01
+West Torrens,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:24:22
+Vlaams Brabant,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:25:11
+Djougou Rural,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Djougou+Rural&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:25:45
+Houéyogbé,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:26:05
+Klouékanmè,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:26:20
+Pobè,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Pob%C3%A8&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:26:40
+Alonso de Ibáñez,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Alonso+de+Ib%C3%A1%C3%B1ez&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:26:54
+Antonio Quijarro,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Antonio+Quijarro&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:27:04
+José María Linares,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Jos%C3%A9+Mar%C3%ADa+Linares&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:27:47
+Nor Carangas,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:28:07
+Tapacarí,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Tapacar%C3%AD&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:28:46
+Tomás Barrón,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Tom%C3%A1s+Barr%C3%B3n&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:28:51
+Abadiânia,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:29:46
+Abatiá,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:30:14
+Abre Campo,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Abre+Campo&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:30:19
+Afuá,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Afu%C3%A1&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:30:38
+Algodão de Jandaíra,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:31:42
+Alto Jequitibá,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:32:29
+Alto Paraná,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Alto+Paran%C3%A1&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:32:34
+Alto Piquiri,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Alto+Piquiri&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:32:50
+Alto Rio Doce,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-02 22:33:05
+Antônio Cardoso,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ant%C3%B4nio+Cardoso&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-02 22:33:45
+Antarctica,GADM ADM_2 未找到 GID_0 对应记录（ISO2=AQ）,gadm_lookup,2026-04-03 01:17:42
+Ain El Berd,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+El+Berd&format=json&limit=1,scan_geocode,2026-04-03 01:18:39
+Ain El Diss,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+El+Diss&format=json&limit=1,scan_geocode,2026-04-03 01:18:42
+Ain El Fakroun,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+El+Fakroun&format=json&limit=1,scan_geocode,2026-04-03 01:18:44
+Ain El Hadid,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+El+Hadid&format=json&limit=1,scan_geocode,2026-04-03 01:18:46
+Ain El Hadjel,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+El+Hadjel&format=json&limit=1,scan_geocode,2026-04-03 01:18:50
+Ain El Ibel,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+El+Ibel&format=json&limit=1,scan_geocode,2026-04-03 01:18:53
+Ain El Kebira,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+El+Kebira&format=json&limit=1,scan_geocode,2026-04-03 01:18:55
+Ain El Kercha,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+El+Kercha&format=json&limit=1,scan_geocode,2026-04-03 01:18:57
+Ain El Melh,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+El+Melh&format=json&limit=1,scan_geocode,2026-04-03 01:18:59
+Ain El Orak,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+El+Orak&format=json&limit=1,scan_geocode,2026-04-03 01:19:01
+Ain Errich,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Errich&format=json&limit=1,scan_geocode,2026-04-03 01:19:03
+Ain Fares,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Fares&format=json&limit=1,scan_geocode,2026-04-03 01:19:05
+Ain Fekan,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Fekan&format=json&limit=1,scan_geocode,2026-04-03 01:19:07
+Ain Ferah,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Ferah&format=json&limit=1,scan_geocode,2026-04-03 01:19:11
+Ain Fettah,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Fettah&format=json&limit=1,scan_geocode,2026-04-03 01:19:13
+Ain Fezza,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Fezza&format=json&limit=1,scan_geocode,2026-04-03 01:19:16
+Ain Frass,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Frass&format=json&limit=1,scan_geocode,2026-04-03 01:19:18
+Ain Ghoraba,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Ghoraba&format=json&limit=1,scan_geocode,2026-04-03 01:19:20
+Ain Kada,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Kada&format=json&limit=1,scan_geocode,2026-04-03 01:19:22
+Ain Kebira,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Kebira&format=json&limit=1,scan_geocode,2026-04-03 01:19:24
+Ain Kechra,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Kechra&format=json&limit=1,scan_geocode,2026-04-03 01:19:26
+Ain Kerma,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Kerma&format=json&limit=1,scan_geocode,2026-04-03 01:19:28
+Ain Kermes,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Kermes&format=json&limit=1,scan_geocode,2026-04-03 01:19:30
+Ain Khadra,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Khadra&format=json&limit=1,scan_geocode,2026-04-03 01:19:32
+Ain Kihel,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Kihel&format=json&limit=1,scan_geocode,2026-04-03 01:19:34
+Ain Lahdjar,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Lahdjar&format=json&limit=1,scan_geocode,2026-04-03 01:19:36
+Ain Laloui,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Laloui&format=json&limit=1,scan_geocode,2026-04-03 01:19:38
+Ain Larbi,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Larbi&format=json&limit=1,scan_geocode,2026-04-03 01:19:40
+Ain Lechiakh,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Lechiakh&format=json&limit=1,scan_geocode,2026-04-03 01:19:42
+Ain M'Lila,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+M%27Lila&format=json&limit=1,scan_geocode,2026-04-03 01:19:44
+Ain Maabed,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Maabed&format=json&limit=1,scan_geocode,2026-04-03 01:19:46
+Ain Makhlouf,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Makhlouf&format=json&limit=1,scan_geocode,2026-04-03 01:19:48
+Ain Mellouk,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Mellouk&format=json&limit=1,scan_geocode,2026-04-03 01:19:50
+Ain Naga,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Naga&format=json&limit=1,scan_geocode,2026-04-03 01:19:53
+Ain Nehala,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Nehala&format=json&limit=1,scan_geocode,2026-04-03 01:19:56
+Ain Nouissy,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Nouissy&format=json&limit=1,scan_geocode,2026-04-03 01:19:59
+Ain Ouksir,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Ouksir&format=json&limit=1,scan_geocode,2026-04-03 01:20:10
+Ain Oulmane,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Oulmane&format=json&limit=1,scan_geocode,2026-04-03 01:20:12
+Ain Oussera,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Oussera&format=json&limit=1,scan_geocode,2026-04-03 01:20:14
+Ain Rahma,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Rahma&format=json&limit=1,scan_geocode,2026-04-03 01:20:16
+Ain Romana,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Romana&format=json&limit=1,scan_geocode,2026-04-03 01:20:20
+Ain Roua,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Roua&format=json&limit=1,scan_geocode,2026-04-03 01:20:23
+Ain Sandel,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Sandel&format=json&limit=1,scan_geocode,2026-04-03 01:20:25
+Ain Sidi Cherif,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Sidi+Cherif&format=json&limit=1,scan_geocode,2026-04-03 01:20:28
+Ain Soltane,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Soltane&format=json&limit=1,scan_geocode,2026-04-03 01:20:30
+Ain Taghrout,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Taghrout&format=json&limit=1,scan_geocode,2026-04-03 01:20:32
+Ain Tagourait,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Tagourait&format=json&limit=1,scan_geocode,2026-04-03 01:20:35
+Ain Tallout,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Tallout&format=json&limit=1,scan_geocode,2026-04-03 01:20:38
+Ain Tarek,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Tarek&format=json&limit=1,scan_geocode,2026-04-03 01:20:40
+Ain Tedles,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Tedles&format=json&limit=1,scan_geocode,2026-04-03 01:20:43
+Ain Temouchent,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Temouchent&format=json&limit=1,scan_geocode,2026-04-03 01:20:45
+Ain Tesra,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Tesra&format=json&limit=1,scan_geocode,2026-04-03 01:20:46
+Ain Thrid,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Thrid&format=json&limit=1,scan_geocode,2026-04-03 01:20:49
+Ain Tindamine,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Tindamine&format=json&limit=1,scan_geocode,2026-04-03 01:20:51
+Ain Tine,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Tine&format=json&limit=1,scan_geocode,2026-04-03 01:20:53
+Ain Tolba,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Tolba&format=json&limit=1,scan_geocode,2026-04-03 01:20:55
+Ain Tork,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Tork&format=json&limit=1,scan_geocode,2026-04-03 01:20:57
+Ain Touila,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Touila&format=json&limit=1,scan_geocode,2026-04-03 01:20:59
+Ain Touta,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Touta&format=json&limit=1,scan_geocode,2026-04-03 01:21:01
+Ain Turk,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Turk&format=json&limit=1,scan_geocode,2026-04-03 01:21:04
+Ain Yagout,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Yagout&format=json&limit=1,scan_geocode,2026-04-03 01:21:06
+Ain Youcef,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Youcef&format=json&limit=1,scan_geocode,2026-04-03 01:21:09
+Ain Zaatout,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Zaatout&format=json&limit=1,scan_geocode,2026-04-03 01:21:11
+Ain Zana,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Zana&format=json&limit=1,scan_geocode,2026-04-03 01:21:13
+Ain Zarit,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Zarit&format=json&limit=1,scan_geocode,2026-04-03 01:21:14
+Ain Zerga,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Zerga&format=json&limit=1,scan_geocode,2026-04-03 01:21:16
+Ain Zitoun,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Zitoun&format=json&limit=1,scan_geocode,2026-04-03 01:21:19
+Ain Zouit,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ain+Zouit&format=json&limit=1,scan_geocode,2026-04-03 01:21:21
+Ait Aggouacha,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ait+Aggouacha&format=json&limit=1,scan_geocode,2026-04-03 01:21:25
+Ait Aissa Mimoun,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ait+Aissa+Mimoun&format=json&limit=1,scan_geocode,2026-04-03 01:21:27
+Ait Bouadou,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ait+Bouadou&format=json&limit=1,scan_geocode,2026-04-03 01:21:29
+Ait Boumehdi,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ait+Boumehdi&format=json&limit=1,scan_geocode,2026-04-03 01:21:31
+Ait Khelili,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ait+Khelili&format=json&limit=1,scan_geocode,2026-04-03 01:21:33
+Ait Laaziz,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ait+Laaziz&format=json&limit=1,scan_geocode,2026-04-03 01:21:35
+Ait Naoual Mezada,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ait+Naoual+Mezada&format=json&limit=1,scan_geocode,2026-04-03 01:21:37
+Ait Oumalou,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ait+Oumalou&format=json&limit=1,scan_geocode,2026-04-03 01:21:39
+Ait R'Zine,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ait+R%27Zine&format=json&limit=1,scan_geocode,2026-04-03 01:21:42
+Ait Toudert,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ait+Toudert&format=json&limit=1,scan_geocode,2026-04-03 01:21:44
+Ait Yahia Moussa,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ait+Yahia+Moussa&format=json&limit=1,scan_geocode,2026-04-03 01:21:45
+Ammi Moussa,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ammi+Moussa&format=json&limit=1,scan_geocode,2026-04-03 01:21:50
+Assi Youcef,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Assi+Youcef&format=json&limit=1,scan_geocode,2026-04-03 01:21:52
+Ath Mansour Taourirt,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ath+Mansour+Taourirt&format=json&limit=1,scan_geocode,2026-04-03 01:21:53
+Azil Abdelkader (Metkouak),429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Azil+Abdelkader+%28Metkouak%29&format=json&limit=1,scan_geocode,2026-04-03 01:21:55
+Bab El Assa,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Bab+El+Assa&format=json&limit=1,scan_geocode,2026-04-03 01:21:57
+Badredine El Mokrani,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Badredine+El+Mokrani&format=json&limit=1,scan_geocode,2026-04-03 01:21:59
+Beidha Bordj,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Beidha+Bordj&format=json&limit=1,scan_geocode,2026-04-03 01:22:03
+Bekkouche Lakhdar,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Bekkouche+Lakhdar&format=json&limit=1,scan_geocode,2026-04-03 01:22:06
+Ben Allal,429 Client Error: Too many requests for url: https://nominatim.openstreetmap.org/search?q=Ben+Allal&format=json&limit=1,scan_geocode,2026-04-03 01:22:10
+Khas Kunar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Khas+Kunar&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D86C6D0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:20:54
+Khwaja Ghar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Khwaja+Ghar&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D87C190>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:20:56
+Kohi Safi,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Kohi+Safi&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D87FAC0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:20:59
+Kuz Kunar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Kuz+Kunar&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1DA2B1C0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:01
+Lal Pur,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Lal+Pur&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D867220>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:03
+Maydan Shahr,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Maydan+Shahr&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D867F70>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:06
+Mirbacha Kot,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Mirbacha+Kot&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D86CD60>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:08
+Muhammad Agha,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Muhammad+Agha&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D86C580>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:11
+Muhmand Dara,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Muhmand+Dara&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D86EA30>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:13
+Nahri Shahi,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Nahri+Shahi&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1DA2B460>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:15
+Pachir Wa Agam,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Pachir+Wa+Agam&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D874EE0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:18
+Puli Khumri,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Puli+Khumri&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D86E190>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:20
+Shakar Dara,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Shakar+Dara&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D86C400>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:23
+Surkh Rod,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Surkh+Rod&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D838610>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:26
+Yangi Qala,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Yangi+Qala&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D87F040>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:29
+Malësi e Madhe,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Mal%C3%ABsi+e+Madhe&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B1D4AA4F0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:21:34
+Dawlat abad,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Dawlat+abad&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000013B350D51F0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:23:08
+Dih Bala,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Dih+Bala&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000013B350EF6A0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:23:10
+Dur Baba,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Dur+Baba&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000013B352A15E0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:23:14
+Gul dara,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Gul+dara&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000013B350E7760>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:23:16
+Hazrati Imam,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Hazrati+Imam&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000013B350D9C10>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:23:18
+Jalal abad,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Jalal+abad&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000013B350EFBB0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:23:21
+Kabul City,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Kabul+City&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000013B350D5430>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:23:23
+Khaki Jabar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Khaki+Jabar&format=json&limit=1 (Caused by ProxyError('Unable to connect to proxy', NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000013B350D6040>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。')))",scan_geocode,2026-04-03 11:23:25
+Bouvet Island,GADM ADM_2 未找到 GID_0 对应记录（ISO2=BV）,gadm_lookup,2026-04-03 11:24:16
+Baghlan City,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-03 11:24:31
+Bati Kot,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bati+Kot&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:24:36
+Chah Ab,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Chah+Ab&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:24:41
+Chahar Asyab,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Chahar+Asyab&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:24:46
+Char Bolak,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-03 11:25:01
+Dashti Archi,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Dashti+Archi&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:25:14
+Dih Sabz,无法解析城市坐标：'Dih Sabz',scan_geocode,2026-04-03 11:25:20
+Ain Bebouche,无法解析城市坐标：'Ain Bebouche',scan_geocode,2026-04-03 11:26:21
+Ain Biya,无法解析城市坐标：'Ain Biya',scan_geocode,2026-04-03 11:26:32
+Ain El Berda,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ain+El+Berda&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:27:07
+Ain El Hadjar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ain+El+Hadjar&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:27:16
+Ain Fekka,无法解析城市坐标：'Ain Fekka',scan_geocode,2026-04-03 11:27:34
+Ain Merrane,无法解析城市坐标：'Ain Merrane',scan_geocode,2026-04-03 11:28:15
+Ain Rekada,无法解析城市坐标：'Ain Rekada',scan_geocode,2026-04-03 11:28:28
+Ain Semara,无法解析城市坐标：'Ain Semara',scan_geocode,2026-04-03 11:28:35
+Amirat Arres,无法解析城市坐标：'Amirat Arres',scan_geocode,2026-04-03 11:29:50
+Baladiet Amor,无法解析城市坐标：'Baladiet Amor',scan_geocode,2026-04-03 11:30:05
+Belaassel Bouzagza,无法解析城市坐标：'Belaassel Bouzagza',scan_geocode,2026-04-03 11:30:12
+Beni Dejllil,无法解析城市坐标：'Beni Dejllil',scan_geocode,2026-04-03 11:30:44
+Bir Ben Laabed,无法解析城市坐标：'Bir Ben Laabed',scan_geocode,2026-04-03 11:31:32
+Bordj Okhriss,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Bordj+Okhriss&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:32:11
+Boudria Beniyadjis,无法解析城市坐标：'Boudria Beniyadjis',scan_geocode,2026-04-03 11:32:42
+Bouti Sayeh,无法解析城市坐标：'Bouti Sayeh',scan_geocode,2026-04-03 11:32:52
+Chellalet Ladhaoura,无法解析城市坐标：'Chellalet Ladhaoura',scan_geocode,2026-04-03 11:33:06
+Dar Ben Abdelah,无法解析城市坐标：'Dar Ben Abdelah',scan_geocode,2026-04-03 11:33:11
+Derradji Bousselah,无法解析城市坐标：'Derradji Bousselah',scan_geocode,2026-04-03 11:33:17
+Dhayet Bendhahoua,无法解析城市坐标：'Dhayet Bendhahoua',scan_geocode,2026-04-03 11:33:19
+Djebala El Khemissi,无法解析城市坐标：'Djebala El Khemissi',scan_geocode,2026-04-03 11:33:24
+Djillali Ben Ammar,无法解析城市坐标：'Djillali Ben Ammar',scan_geocode,2026-04-03 11:33:34
+El Dhaala,无法解析城市坐标：'El Dhaala',scan_geocode,2026-04-03 11:34:25
+El Ghomri,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=El+Ghomri&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:34:46
+El Hadjab,无法解析城市坐标：'El Hadjab',scan_geocode,2026-04-03 11:35:12
+El Haouaita,无法解析城市坐标：'El Haouaita',scan_geocode,2026-04-03 11:35:32
+El Kheither,无法解析城市坐标：'El Kheither',scan_geocode,2026-04-03 11:36:04
+El Oumaria,无法解析城市坐标：'El Oumaria',scan_geocode,2026-04-03 11:36:47
+Emjez Edchich,无法解析城市坐标：'Emjez Edchich',scan_geocode,2026-04-03 11:36:59
+Guenzet Tassameurt,无法解析城市坐标：'Guenzet Tassameurt',scan_geocode,2026-04-03 11:37:12
+Ifelain Ilmathen,无法解析城市坐标：'Ifelain Ilmathen',scan_geocode,2026-04-03 11:38:02
+Khatouti Sed Eldjir,无法解析城市坐标：'Khatouti Sed Eldjir',scan_geocode,2026-04-03 11:38:09
+Kheir Oued Adjoul,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Kheir+Oued+Adjoul&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:38:14
+Kheng Maoun,无法解析城市坐标：'Kheng Maoun',scan_geocode,2026-04-03 11:38:18
+Magtaa Douz,无法解析城市坐标：'Magtaa Douz',scan_geocode,2026-04-03 11:38:32
+Medjaz Sfa,无法解析城市坐标：'Medjaz Sfa',scan_geocode,2026-04-03 11:38:41
+Mohamed Boudiaf,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Mohamed+Boudiaf&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:38:52
+Oued Athmenia,无法解析城市坐标：'Oued Athmenia',scan_geocode,2026-04-03 11:39:08
+Oued Mora,无法解析城市坐标：'Oued Mora',scan_geocode,2026-04-03 11:39:57
+Oued Sefioune,无法解析城市坐标：'Oued Sefioune',scan_geocode,2026-04-03 11:40:02
+Ouled Daid,无法解析城市坐标：'Ouled Daid',scan_geocode,2026-04-03 11:40:38
+Ouled Hebbaba,无法解析城市坐标：'Ouled Hebbaba',scan_geocode,2026-04-03 11:40:51
+Ouled Khelouf,无法解析城市坐标：'Ouled Khelouf',scan_geocode,2026-04-03 11:40:57
+Ouled Maalah,无法解析城市坐标：'Ouled Maalah',scan_geocode,2026-04-03 11:40:59
+Ouled Maaraf,无法解析城市坐标：'Ouled Maaraf',scan_geocode,2026-04-03 11:41:02
+Ouled Riyah,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Ouled+Riyah&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:41:20
+Ouled Sellem,无法解析城市坐标：'Ouled Sellem',scan_geocode,2026-04-03 11:41:22
+Ouled Yahia Khadrouche,无法解析城市坐标：'Ouled Yahia Khadrouche',scan_geocode,2026-04-03 11:41:37
+Oum El Djellil,无法解析城市坐标：'Oum El Djellil',scan_geocode,2026-04-03 11:41:50
+Sebbaa Chioukh,无法解析城市坐标：'Sebbaa Chioukh',scan_geocode,2026-04-03 11:42:18
+Selaoua Announa,无法解析城市坐标：'Selaoua Announa',scan_geocode,2026-04-03 11:42:22
+Si El Mahdjoub,无法解析城市坐标：'Si El Mahdjoub',scan_geocode,2026-04-03 11:42:27
+Sidi Abdeldjebar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Abdeldjebar&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:42:35
+Sidi Ahmed,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Ahmed&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:42:52
+Sidi Dahou Zair,无法解析城市坐标：'Sidi Dahou Zair',scan_geocode,2026-04-03 11:43:33
+Sidi Lakhdar,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Sidi+Lakhdar&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:44:12
+Souk Tleta,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Souk+Tleta&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:45:12
+Taourit Ighil,无法解析城市坐标：'Taourit Ighil',scan_geocode,2026-04-03 11:45:23
+Tessala Lamtai,无法解析城市坐标：'Tessala Lamtai',scan_geocode,2026-04-03 11:45:34
+Thleth Douair,无法解析城市坐标：'Thleth Douair',scan_geocode,2026-04-03 11:45:38
+Chos Malal,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Chos+Malal&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:46:31
+Famaillá,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Famaill%C3%A1&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:46:54
+Marcos Juárez,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=Marcos+Ju%C3%A1rez&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:48:32
+Liverpool Plains,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)",scan_geocode,2026-04-03 11:51:45
+Port Pirie City and Dists,无法解析城市坐标：'Port Pirie City and Dists',scan_geocode,2026-04-03 11:52:49
+Unincorporated Australian Capita,无法解析城市坐标：'Unincorporated Australian Capita',scan_geocode,2026-04-03 11:53:24
+İsmayıllı,"HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /search?q=%C4%B0smay%C4%B1ll%C4%B1&format=json&limit=1 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1122)')))",scan_geocode,2026-04-03 11:55:18
+Tərtər (Nagorno-Karabakh),无法解析城市坐标：'Tərtər (Nagorno-Karabakh)',scan_geocode,2026-04-03 11:55:31
+Djougou Urbain,无法解析城市坐标：'Djougou Urbain',scan_geocode,2026-04-03 11:56:19
+Obispo Santistéban,无法解析城市坐标：'Obispo Santistéban',scan_geocode,2026-04-03 11:57:15
+Ngwaketse Central,无法解析城市坐标：'Ngwaketse Central',scan_geocode,2026-04-03 11:57:43
+Ngwaketse South,无法解析城市坐标：'Ngwaketse South',scan_geocode,2026-04-03 11:57:44
+Cocos (Keeling) Islands,GADM ADM_2 未找到 GID_0 对应记录（ISO2=CC）,gadm_lookup,2026-04-03 12:19:10
+Christmas Island,GADM ADM_2 未找到 GID_0 对应记录（ISO2=CX）,gadm_lookup,2026-04-03 16:28:06
+Kiribati,GADM ADM_2 未找到 GID_0 对应记录（ISO2=KI）,gadm_lookup,2026-04-03 22:32:30
+Falkland Islands (Malvinas),GADM ADM_2 未找到 GID_0 对应记录（ISO2=FK）,gadm_lookup,2026-04-04 08:13:12
+Gibraltar,GADM ADM_2 未找到 GID_0 对应记录（ISO2=GI）,gadm_lookup,2026-04-04 09:27:05
+Heard Island and McDonald Islands,GADM ADM_2 未找到 GID_0 对应记录（ISO2=HM）,gadm_lookup,2026-04-04 10:52:49
+British Indian Ocean Territory,GADM ADM_2 未找到 GID_0 对应记录（ISO2=IO）,gadm_lookup,2026-04-04 12:56:47
+Saint Martin (French part),GADM ADM_2 未找到 GID_0 对应记录（ISO2=MF）,gadm_lookup,2026-04-04 15:45:22
+Maldives,GADM ADM_2 未找到 GID_0 对应记录（ISO2=MV）,gadm_lookup,2026-04-04 17:14:38
+Norfolk Island,GADM ADM_2 未找到 GID_0 对应记录（ISO2=NF）,gadm_lookup,2026-04-05 08:27:53
+Niue,GADM ADM_2 未找到 GID_0 对应记录（ISO2=NU）,gadm_lookup,2026-04-05 08:32:34
+Pitcairn,GADM ADM_2 未找到 GID_0 对应记录（ISO2=PN）,gadm_lookup,2026-04-05 09:18:22
+South Georgia and the South Sandwich Islands,GADM ADM_2 未找到 GID_0 对应记录（ISO2=GS）,gadm_lookup,2026-04-05 09:37:22
+Holy See (Vatican City State),GADM ADM_2 未找到 GID_0 对应记录（ISO2=VA）,gadm_lookup,2026-04-05 11:14:39
+"Bolivia, Plurinational State ofl",pycountry 无法解析国家名,country_lookup,2026-04-21 22:09:43
+Monaco,GADM ADM_2 未找到 GID_0 对应记录（ISO2=MC）,gadm_lookup,2026-04-22 11:26:16
+Democratic Republic of the Congo,pycountry 无法解析国家名,country_lookup,2026-05-03 18:06:12
+Turkey,pycountry 无法解析国家名,country_lookup,2026-05-03 23:25:43

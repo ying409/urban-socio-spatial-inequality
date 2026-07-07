@@ -1,0 +1,4 @@
+target,best_model,R2_CV,RMSE_CV
+gii,RandomForest,0.9356,0.017301
+lii,RandomForest,0.9383,0.017295
+delta,RandomForest,0.9338,0.016195

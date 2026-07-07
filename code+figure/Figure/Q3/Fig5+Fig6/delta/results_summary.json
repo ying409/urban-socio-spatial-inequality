@@ -1,0 +1,92 @@
+{
+  "target": "delta",
+  "n_samples": 300080,
+  "models": [
+    {
+      "Model": "RandomForest",
+      "R²_CV": 0.9338,
+      "R²_CV_std": 0.0023,
+      "RMSE_CV": 0.016195,
+      "R²_Train": 0.9616
+    },
+    {
+      "Model": "LightGBM",
+      "R²_CV": 0.8524,
+      "R²_CV_std": 0.003,
+      "RMSE_CV": 0.024176,
+      "R²_Train": 0.8621
+    },
+    {
+      "Model": "XGBoost",
+      "R²_CV": 0.7809,
+      "R²_CV_std": 0.0039,
+      "RMSE_CV": 0.029457,
+      "R²_Train": 0.7876
+    },
+    {
+      "Model": "CatBoost",
+      "R²_CV": 0.5671,
+      "R²_CV_std": 0.0021,
+      "RMSE_CV": 0.041408,
+      "R²_Train": 0.5665
+    }
+  ],
+  "shap_top3": {
+    "RandomForest": [
+      {
+        "feature": "Human Footprint Index",
+        "mean_abs_shap": 0.011328986190971441
+      },
+      {
+        "feature": "Land-cover Diversity (SHDI)",
+        "mean_abs_shap": 0.010489164177630322
+      },
+      {
+        "feature": "Annual Precipitation",
+        "mean_abs_shap": 0.009478757080144966
+      }
+    ],
+    "XGBoost": [
+      {
+        "feature": "Human Footprint Index",
+        "mean_abs_shap": 0.009582829661667347
+      },
+      {
+        "feature": "Land-cover Diversity (SHDI)",
+        "mean_abs_shap": 0.008382159285247326
+      },
+      {
+        "feature": "Annual Precipitation",
+        "mean_abs_shap": 0.008370946161448956
+      }
+    ],
+    "LightGBM": [
+      {
+        "feature": "Human Footprint Index",
+        "mean_abs_shap": 0.011123417835971308
+      },
+      {
+        "feature": "Land-cover Diversity (SHDI)",
+        "mean_abs_shap": 0.009203742387008053
+      },
+      {
+        "feature": "Impervious Surface Ratio",
+        "mean_abs_shap": 0.008450456469956768
+      }
+    ],
+    "CatBoost": [
+      {
+        "feature": "Human Footprint Index",
+        "mean_abs_shap": 0.007382413562340849
+      },
+      {
+        "feature": "Land-cover Diversity (SHDI)",
+        "mean_abs_shap": 0.006414332190334843
+      },
+      {
+        "feature": "Annual Precipitation",
+        "mean_abs_shap": 0.0058766587360243976
+      }
+    ]
+  }
+}

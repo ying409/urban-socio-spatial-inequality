@@ -1,0 +1,34 @@
+============================================================
+  城市紧凑度计算（修复版：使用已裁剪 built_s_100m.tif）
+============================================================
+  面板城市数：4919
+
+  [路径诊断] 抽查前 3 个城市：
+    Annaba 2000  ✓ F:\output\Algeria\Annaba\2000\built_s_100m.tif
+    Annaba 2005  ✓ F:\output\Algeria\Annaba\2005\built_s_100m.tif
+    Annaba 2010  ✓ F:\output\Algeria\Annaba\2010\built_s_100m.tif
+    Annaba 2015  ✓ F:\output\Algeria\Annaba\2015\built_s_100m.tif
+    Annaba 2020  ✓ F:\output\Algeria\Annaba\2020\built_s_100m.tif
+    Arzew 2000  ✓ F:\output\Algeria\Arzew\2000\built_s_100m.tif
+    Arzew 2005  ✓ F:\output\Algeria\Arzew\2005\built_s_100m.tif
+    Arzew 2010  ✓ F:\output\Algeria\Arzew\2010\built_s_100m.tif
+    Arzew 2015  ✓ F:\output\Algeria\Arzew\2015\built_s_100m.tif
+    Arzew 2020  ✓ F:\output\Algeria\Arzew\2020\built_s_100m.tif
+    Baraki 2000  ✓ F:\output\Algeria\Baraki\2000\built_s_100m.tif
+    Baraki 2005  ✓ F:\output\Algeria\Baraki\2005\built_s_100m.tif
+    Baraki 2010  ✓ F:\output\Algeria\Baraki\2010\built_s_100m.tif
+    Baraki 2015  ✓ F:\output\Algeria\Baraki\2015\built_s_100m.tif
+    Baraki 2020  ✓ F:\output\Algeria\Baraki\2020\built_s_100m.tif
+  待处理：24595 条（已跳过 0 条）
+
+
+  ── 结果摘要 ──────────────────────────────────
+  总记录：24595
+  compactness 非空率：81.9%
+  built_tif 找到：20137  未找到：1323
+  boundary 未找到：3135
+  compactness 均值：0.9995
+  compactness 中位数：1.0000
+  compactness 范围：0.0111 ~ 1.0000
+
+  用时：23398.0s

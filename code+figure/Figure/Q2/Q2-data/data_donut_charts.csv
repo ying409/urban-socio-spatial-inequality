@@ -1,0 +1,121 @@
+﻿year,continent,continent_label,typology,count,pct_within_continent,continent_total,continent_pct_of_global,global_total
+2000,Africa,Africa,HG-Reduce,96,27.43,350,8.89,3935
+2000,Africa,Africa,HG-Expand,34,9.71,350,8.89,3935
+2000,Africa,Africa,LG-Reduce,87,24.86,350,8.89,3935
+2000,Africa,Africa,LG-Expand,133,38.0,350,8.89,3935
+2000,Asia,Asia,HG-Reduce,442,29.7,1488,37.81,3935
+2000,Asia,Asia,HG-Expand,295,19.83,1488,37.81,3935
+2000,Asia,Asia,LG-Reduce,338,22.72,1488,37.81,3935
+2000,Asia,Asia,LG-Expand,413,27.76,1488,37.81,3935
+2000,Europe,Europe,HG-Reduce,135,22.8,592,15.04,3935
+2000,Europe,Europe,HG-Expand,94,15.88,592,15.04,3935
+2000,Europe,Europe,LG-Reduce,139,23.48,592,15.04,3935
+2000,Europe,Europe,LG-Expand,224,37.84,592,15.04,3935
+2000,North_America,N. America,HG-Reduce,339,27.83,1218,30.95,3935
+2000,North_America,N. America,HG-Expand,250,20.53,1218,30.95,3935
+2000,North_America,N. America,LG-Reduce,221,18.14,1218,30.95,3935
+2000,North_America,N. America,LG-Expand,408,33.5,1218,30.95,3935
+2000,South_America,S. America,HG-Reduce,61,33.7,181,4.6,3935
+2000,South_America,S. America,HG-Expand,36,19.89,181,4.6,3935
+2000,South_America,S. America,LG-Reduce,30,16.57,181,4.6,3935
+2000,South_America,S. America,LG-Expand,54,29.83,181,4.6,3935
+2000,Oceania,Oceania,HG-Reduce,17,19.77,86,2.19,3935
+2000,Oceania,Oceania,HG-Expand,11,12.79,86,2.19,3935
+2000,Oceania,Oceania,LG-Reduce,38,44.19,86,2.19,3935
+2000,Oceania,Oceania,LG-Expand,20,23.26,86,2.19,3935
+2005,Africa,Africa,HG-Reduce,71,21.13,336,8.5,3954
+2005,Africa,Africa,HG-Expand,42,12.5,336,8.5,3954
+2005,Africa,Africa,LG-Reduce,93,27.68,336,8.5,3954
+2005,Africa,Africa,LG-Expand,130,38.69,336,8.5,3954
+2005,Asia,Asia,HG-Reduce,467,31.07,1503,38.01,3954
+2005,Asia,Asia,HG-Expand,288,19.16,1503,38.01,3954
+2005,Asia,Asia,LG-Reduce,322,21.42,1503,38.01,3954
+2005,Asia,Asia,LG-Expand,426,28.34,1503,38.01,3954
+2005,Europe,Europe,HG-Reduce,155,25.66,604,15.28,3954
+2005,Europe,Europe,HG-Expand,82,13.58,604,15.28,3954
+2005,Europe,Europe,LG-Reduce,124,20.53,604,15.28,3954
+2005,Europe,Europe,LG-Expand,243,40.23,604,15.28,3954
+2005,North_America,N. America,HG-Reduce,392,31.72,1236,31.26,3954
+2005,North_America,N. America,HG-Expand,223,18.04,1236,31.26,3954
+2005,North_America,N. America,LG-Reduce,226,18.28,1236,31.26,3954
+2005,North_America,N. America,LG-Expand,395,31.96,1236,31.26,3954
+2005,South_America,S. America,HG-Reduce,60,35.09,171,4.32,3954
+2005,South_America,S. America,HG-Expand,24,14.04,171,4.32,3954
+2005,South_America,S. America,LG-Reduce,35,20.47,171,4.32,3954
+2005,South_America,S. America,LG-Expand,52,30.41,171,4.32,3954
+2005,Oceania,Oceania,HG-Reduce,14,16.47,85,2.15,3954
+2005,Oceania,Oceania,HG-Expand,11,12.94,85,2.15,3954
+2005,Oceania,Oceania,LG-Reduce,19,22.35,85,2.15,3954
+2005,Oceania,Oceania,LG-Expand,41,48.24,85,2.15,3954
+2010,Africa,Africa,HG-Reduce,72,21.18,340,8.54,3980
+2010,Africa,Africa,HG-Expand,42,12.35,340,8.54,3980
+2010,Africa,Africa,LG-Reduce,68,20.0,340,8.54,3980
+2010,Africa,Africa,LG-Expand,158,46.47,340,8.54,3980
+2010,Asia,Asia,HG-Reduce,456,30.26,1507,37.86,3980
+2010,Asia,Asia,HG-Expand,274,18.18,1507,37.86,3980
+2010,Asia,Asia,LG-Reduce,280,18.58,1507,37.86,3980
+2010,Asia,Asia,LG-Expand,497,32.98,1507,37.86,3980
+2010,Europe,Europe,HG-Reduce,159,26.37,603,15.15,3980
+2010,Europe,Europe,HG-Expand,94,15.59,603,15.15,3980
+2010,Europe,Europe,LG-Reduce,138,22.89,603,15.15,3980
+2010,Europe,Europe,LG-Expand,212,35.16,603,15.15,3980
+2010,North_America,N. America,HG-Reduce,380,30.62,1241,31.18,3980
+2010,North_America,N. America,HG-Expand,257,20.71,1241,31.18,3980
+2010,North_America,N. America,LG-Reduce,225,18.13,1241,31.18,3980
+2010,North_America,N. America,LG-Expand,379,30.54,1241,31.18,3980
+2010,South_America,S. America,HG-Reduce,55,30.39,181,4.55,3980
+2010,South_America,S. America,HG-Expand,38,20.99,181,4.55,3980
+2010,South_America,S. America,LG-Reduce,27,14.92,181,4.55,3980
+2010,South_America,S. America,LG-Expand,61,33.7,181,4.55,3980
+2010,Oceania,Oceania,HG-Reduce,18,20.22,89,2.24,3980
+2010,Oceania,Oceania,HG-Expand,12,13.48,89,2.24,3980
+2010,Oceania,Oceania,LG-Reduce,16,17.98,89,2.24,3980
+2010,Oceania,Oceania,LG-Expand,43,48.31,89,2.24,3980
+2015,Africa,Africa,HG-Reduce,95,28.19,337,8.37,4025
+2015,Africa,Africa,HG-Expand,35,10.39,337,8.37,4025
+2015,Africa,Africa,LG-Reduce,60,17.8,337,8.37,4025
+2015,Africa,Africa,LG-Expand,147,43.62,337,8.37,4025
+2015,Asia,Asia,HG-Reduce,458,29.34,1561,38.78,4025
+2015,Asia,Asia,HG-Expand,307,19.67,1561,38.78,4025
+2015,Asia,Asia,LG-Reduce,359,23.0,1561,38.78,4025
+2015,Asia,Asia,LG-Expand,437,27.99,1561,38.78,4025
+2015,Europe,Europe,HG-Reduce,131,21.94,597,14.83,4025
+2015,Europe,Europe,HG-Expand,93,15.58,597,14.83,4025
+2015,Europe,Europe,LG-Reduce,119,19.93,597,14.83,4025
+2015,Europe,Europe,LG-Expand,254,42.55,597,14.83,4025
+2015,North_America,N. America,HG-Reduce,415,33.23,1249,31.03,4025
+2015,North_America,N. America,HG-Expand,217,17.37,1249,31.03,4025
+2015,North_America,N. America,LG-Reduce,230,18.41,1249,31.03,4025
+2015,North_America,N. America,LG-Expand,387,30.98,1249,31.03,4025
+2015,South_America,S. America,HG-Reduce,43,25.0,172,4.27,4025
+2015,South_America,S. America,HG-Expand,28,16.28,172,4.27,4025
+2015,South_America,S. America,LG-Reduce,35,20.35,172,4.27,4025
+2015,South_America,S. America,LG-Expand,66,38.37,172,4.27,4025
+2015,Oceania,Oceania,HG-Reduce,8,9.2,87,2.16,4025
+2015,Oceania,Oceania,HG-Expand,13,14.94,87,2.16,4025
+2015,Oceania,Oceania,LG-Reduce,32,36.78,87,2.16,4025
+2015,Oceania,Oceania,LG-Expand,34,39.08,87,2.16,4025
+2020,Africa,Africa,HG-Reduce,108,26.6,406,9.11,4457
+2020,Africa,Africa,HG-Expand,69,17.0,406,9.11,4457
+2020,Africa,Africa,LG-Reduce,65,16.01,406,9.11,4457
+2020,Africa,Africa,LG-Expand,164,40.39,406,9.11,4457
+2020,Asia,Asia,HG-Reduce,484,27.66,1750,39.26,4457
+2020,Asia,Asia,HG-Expand,349,19.94,1750,39.26,4457
+2020,Asia,Asia,LG-Reduce,349,19.94,1750,39.26,4457
+2020,Asia,Asia,LG-Expand,568,32.46,1750,39.26,4457
+2020,Europe,Europe,HG-Reduce,164,26.84,611,13.71,4457
+2020,Europe,Europe,HG-Expand,97,15.88,611,13.71,4457
+2020,Europe,Europe,LG-Reduce,129,21.11,611,13.71,4457
+2020,Europe,Europe,LG-Expand,221,36.17,611,13.71,4457
+2020,North_America,N. America,HG-Reduce,484,34.38,1408,31.59,4457
+2020,North_America,N. America,HG-Expand,291,20.67,1408,31.59,4457
+2020,North_America,N. America,LG-Reduce,272,19.32,1408,31.59,4457
+2020,North_America,N. America,LG-Expand,361,25.64,1408,31.59,4457
+2020,South_America,S. America,HG-Reduce,44,25.29,174,3.9,4457
+2020,South_America,S. America,HG-Expand,29,16.67,174,3.9,4457
+2020,South_America,S. America,LG-Reduce,31,17.82,174,3.9,4457
+2020,South_America,S. America,LG-Expand,70,40.23,174,3.9,4457
+2020,Oceania,Oceania,HG-Reduce,20,22.47,89,2.0,4457
+2020,Oceania,Oceania,HG-Expand,8,8.99,89,2.0,4457
+2020,Oceania,Oceania,LG-Reduce,25,28.09,89,2.0,4457
+2020,Oceania,Oceania,LG-Expand,36,40.45,89,2.0,4457

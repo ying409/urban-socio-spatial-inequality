@@ -1,0 +1,92 @@
+{
+  "target": "gini_2d",
+  "n_samples": 300080,
+  "models": [
+    {
+      "Model": "RandomForest",
+      "R²_CV": 0.9356,
+      "R²_CV_std": 0.0006,
+      "RMSE_CV": 0.017301,
+      "R²_Train": 0.9634
+    },
+    {
+      "Model": "LightGBM",
+      "R²_CV": 0.8584,
+      "R²_CV_std": 0.0012,
+      "RMSE_CV": 0.025647,
+      "R²_Train": 0.8662
+    },
+    {
+      "Model": "XGBoost",
+      "R²_CV": 0.7802,
+      "R²_CV_std": 0.0022,
+      "RMSE_CV": 0.031952,
+      "R²_Train": 0.7888
+    },
+    {
+      "Model": "CatBoost",
+      "R²_CV": 0.5589,
+      "R²_CV_std": 0.0019,
+      "RMSE_CV": 0.045267,
+      "R²_Train": 0.5625
+    }
+  ],
+  "shap_top3": {
+    "RandomForest": [
+      {
+        "feature": "Land-cover Diversity (SHDI)",
+        "mean_abs_shap": 0.015568133833566514
+      },
+      {
+        "feature": "Human Footprint Index",
+        "mean_abs_shap": 0.01130409220423893
+      },
+      {
+        "feature": "GDP per Capita",
+        "mean_abs_shap": 0.00995634424936149
+      }
+    ],
+    "XGBoost": [
+      {
+        "feature": "Land-cover Diversity (SHDI)",
+        "mean_abs_shap": 0.014561870135366917
+      },
+      {
+        "feature": "Human Footprint Index",
+        "mean_abs_shap": 0.010610505938529968
+      },
+      {
+        "feature": "GDP per Capita",
+        "mean_abs_shap": 0.008391468785703182
+      }
+    ],
+    "LightGBM": [
+      {
+        "feature": "Land-cover Diversity (SHDI)",
+        "mean_abs_shap": 0.015838379756402416
+      },
+      {
+        "feature": "Human Footprint Index",
+        "mean_abs_shap": 0.010270358299624423
+      },
+      {
+        "feature": "GDP per Capita",
+        "mean_abs_shap": 0.009035728458453476
+      }
+    ],
+    "CatBoost": [
+      {
+        "feature": "Land-cover Diversity (SHDI)",
+        "mean_abs_shap": 0.011978625407068268
+      },
+      {
+        "feature": "Human Footprint Index",
+        "mean_abs_shap": 0.008022516993784444
+      },
+      {
+        "feature": "GDP per Capita",
+        "mean_abs_shap": 0.006869873232683511
+      }
+    ]
+  }
+}

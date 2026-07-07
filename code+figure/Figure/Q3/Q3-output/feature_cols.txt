@@ -1,0 +1,12 @@
+annual_prec
+impervious
+land_cover_shdi
+human_footprint
+gdp_pc
+pop_growth
+ntl_gini
+gini_2d_baseline
+year_idx
+continent_code
+pop_size
+gini_2d

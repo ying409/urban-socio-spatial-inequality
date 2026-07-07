@@ -1,0 +1,178 @@
+============================================================
+全局/局部空间自相关分析  汇总报告（Gini 2D + 3D）
+============================================================
+
+■ 全局 Moran's I（逐年，带宽 1500km）
+----------------------------------------
+  含义：I > 0 → 高分异城市在地理上倾向聚集
+         I ≈ 0 → 空间随机分布
+         I < 0 → 高分异城市倾向分散
+
+  ── GINI_2D ──
+    year=2000  n=3935  I=0.0575  z=31.527  p_norm=0.0000  p_perm=0.0000  ***
+    year=2005  n=3954  I=0.0704  z=38.823  p_norm=0.0000  p_perm=0.0000  ***
+    year=2010  n=3980  I=0.0702  z=38.819  p_norm=0.0000  p_perm=0.0000  ***
+    year=2015  n=4025  I=0.0844  z=47.354  p_norm=0.0000  p_perm=0.0000  ***
+    year=2020  n=4457  I=0.0847  z=52.655  p_norm=0.0000  p_perm=0.0000  ***
+
+  ── GINI_3D ──
+    year=2000  n=3935  I=0.0700  z=38.337  p_norm=0.0000  p_perm=0.0000  ***
+    year=2005  n=3954  I=0.0735  z=40.537  p_norm=0.0000  p_perm=0.0000  ***
+    year=2010  n=3980  I=0.0695  z=38.404  p_norm=0.0000  p_perm=0.0000  ***
+    year=2015  n=4025  I=0.0986  z=55.288  p_norm=0.0000  p_perm=0.0000  ***
+    year=2020  n=4457  I=0.0909  z=56.491  p_norm=0.0000  p_perm=0.0000  ***
+
+  p 值标注：*** p<0.001  ** p<0.01  * p<0.05  ns 不显著
+
+■ LISA 显著城市汇总（alpha=0.05，带宽 1500km）
+----------------------------------------
+  HH=热点  LL=冷点  HL=局部高异常  LH=局部低异常
+
+  ── GINI_2D ──
+  year=2000：显著城市 2218 个
+    HH（730）: Sherobod, Muzrabot, Pop, Bannu, Buvayda, Pastdarg'om, Sargodha, Kulob, Oltiariq, Qo'rg'ontepa...
+    LL（608）: Wanneroo, Bayswater, Cockburn, Gosnells, Joondalup, Melville, Williams, Kawaguchi, Kanazawa, Buk...
+    HL（282）: West-Vlaanderen, Kiel, Boyle, Qiqihar, Gera, Staffordshire, Mayenne, Miaoli, Salzgitter, Maghnia...
+    LH（598）: Balod, Kadirli, Celaya, Otero, Bent, Sangli, Matagorda, Lampasas, Koziatyns'kyi, Gwalior...
+  year=2005：显著城市 2538 个
+    HH（855）: Pop, Karakoyunlu, Oltiariq, Kordayskiy, Neer, Dang'ara, Boyovut, Pastdarg'om, Qo'shko'pir, Boldumsaz...
+    LL（664）: Wanneroo, Bayswater, Cockburn, Gosnells, Joondalup, Melville, York, Albany, Accra, Adenta...
+    HL（328）: Yingtan, Yonne, Kōriyama, Meurthe-et-Moselle, Kumamoto, Flintshire, Denbighshire, Jiangmen, Oise, Lassen...
+    LH（691）: Chernivets'ka, Merrick, Pernik, Erath, Meeker, Akhisar, Tavush, Karbala, Zacatecas, Khordha...
+  year=2010：显著城市 2467 个
+    HH（924）: Bekobod, Xo'jaobod, Dang'ara, To'raqo'rg'on, O'zbekiston, Amudaryo, Urgut, Toyloq, Boldumsaz, Shahrisabz...
+    LL（568）: Cockburn, Tomakomai, Akita, Albany, Kawaguchi, Kanazawa, Niigata, Tsuchiura, Brisbane, Iwata...
+    HL（280）: Morioka, Wuppertal, Gera, Marburg-Biedenkopf, Shūnan, Peterborough, Maladechna, Indre-et-Loire, Toowoomba, Damyang...
+    LH（695）: Rock, Pakdasht, Miller, Greer, Ahome, Coffey, Sanborn, Rupnagar, Bankura, Eflani...
+  year=2015：显著城市 2722 个
+    HH（1032）: Bekobod, Ar-Rastan, Karakoyunlu, Dang'ara, Tamiyah, Didim, Ajloun, Qo'rg'ontepa, Sanmatenga, Angor...
+    LL（622）: Bayswater, Cockburn, Gosnells, Joondalup, Melville, Williams, Iwata, Hamamatsu, Chilgok, Gimcheon...
+    HL（273）: Jinzhong, Charente, Dortmund, Vilniaus, Wyong, Neuwied, Aude, Ardennes, Hezhou, Isahaya...
+    LH（795）: Nemaha, Xatirchi, Kestel, Texas, Stutsman, Laclede, Anantapur, Lonoke, Fuwah, Singrauli...
+  year=2020：显著城市 3387 个
+    HH（1383）: Utmah, Anss, Baydhabo, Harad, Maqbanah, Khanfir, Hayfan, Gaalkacayo, Tuxpan, Huatabampo...
+    LL（673）: Hitachi, Cardinia, Chilgok, Gimcheon, Gumi, Adelaide, Salisbury, Onkaparinga, Penrith, Fukui...
+    HL（309）: Marne, Hamburg, Florence, Kladno, Loire-Atlantique, Tsuyama, Guiyang, Inverclyde, Vosges, Essonne...
+    LH（1022）: Erbaa, Franklin, Scotland, Hemphill, Selendi, Shiawassee, Nicholas, Kalkandere, Furqat, Walker...
+
+  ── GINI_3D ──
+  year=2000：显著城市 2341 个
+    HH（800）: An-Nabk, Eruh, Amudaryo, Takestan, Baykan, Sonqor, Bog'dod, Boldumsaz, Mirzaobod, Pop...
+    LL（629）: Wanneroo, Toyama, Gosnells, Bayswater, Cockburn, Joondalup, Melville, Williams, Hitachinaka, Niihama...
+    HL（269）: Marburg-Biedenkopf, Oxfordshire, Wiesbaden, Xinxiang, Mainz, Ulm, Recklinghausen, Murray, Ardèche, Perquimans...
+    LH（643）: Kota, Hama, Hood, Hit, Garland, Hemphill, Timisoara, Stryis'kyi, Columbia, Cottonwood...
+  year=2005：显著城市 2351 个
+    HH（874）: Kohat, Goranboy, Andimeshk, Neer, Amudaryo, Daraa, Kordayskiy, Pakdasht, Jableh, Emirgazi...
+    LL（560）: Hachinohe, Fujieda, Daedeok, Geumsan, Gongju, Yuseong, Gyeryong, Samba, Naha, Cacuaco...
+    HL（227）: Fujinomiya, Fuji, Inverclyde, Eure, Nantucket, Allier, Zigong, Sarthe, Tai'an, Linyi...
+    LH（690）: Guthrie, Sully, Payne, Szolnok, Erath, Hamlin, Bathinda, Hemphill, Republic, Barnes...
+  year=2010：显著城市 2492 个
+    HH（934）: Amudaryo, Kangavar, Aqaba, Kohat, Ituiutaba, Boldumsaz, Buloqboshi, Daraa, Langrud, Paracatu...
+    LL（602）: Tomakomai, Matsusaka, Fukui, Yokosuka, Gangneung, Williams, Bayswater, Cockburn, Gosnells, Joondalup...
+    HL（262）: Gera, Harvey, Smalyavichy, Dingxi, Erfurt, Warringah, Jilin, Hainaut, Yingtan, Verona...
+    LH（694）: Chickasaw, Nahrin, Vaslui, Larimer, Rains, Laramie, Badr, Gerger, Chittaurgarh, Pennington...
+  year=2015：显著城市 2494 个
+    HH（892）: Karakoyunlu, Rudbar, Bajil, Ar-Raqqah, Lapseki, Gelibolu, Sarab, Larnaca, Shirak, Sonqor...
+    LL（624）: Kisarazu, Gimje, Iksan, Shizuoka, Ageo, Fujimino, Higashimurayama, Kodaira, Niiza, Saitama...
+    HL（269）: Marion, Nasushiobara, Dillon, Vance, Gard, Accomack, Vizcaya, Granville, Yuxi, Bern...
+    LH（709）: Nadvirnians'kyi, Choloma, Nobles, Kancheepuram, Kearney, Kobryn, Pescara, Apopa, Warangal, McClain...
+  year=2020：显著城市 3241 个
+    HH（1126）: Baydhabo, Tuban, Harad, Milhan, Badhan, Damt, Sahar, Bajil, Anss, Utmah...
+    LL（875）: Peterborough, Akita, Banyule, Boroondara, Maribyrnong, Melbourne, Moreland, Stonnington, Wyndham, Bayside...
+    HL（381）: Shropshire, Roanoke, Hōfu, Banks, Stephens, Saluda, Kershaw, Vejle, Penrith, Horry...
+    LH（859）: Story, Hareri, Wilson, Paxtaobod, Aligarh, Rockwall, Maricopa, Didim, Dahuk, Auraiya...
+
+■ 大洲差异检验（逐年 × 指标，KW + Bonferroni）
+----------------------------------------
+  ── GINI_2D ──
+  year=2000  显著大洲对 8 对：
+    Asia vs Europe  p_adj=0.0000 *
+    Europe vs North_America  p_adj=0.0000 *
+    Africa vs Asia  p_adj=0.0000 *
+    Africa vs North_America  p_adj=0.0002 *
+    Asia vs Oceania  p_adj=0.0006 *
+    North_America vs Oceania  p_adj=0.0020 *
+    Oceania vs South_America  p_adj=0.0112 *
+    Europe vs South_America  p_adj=0.0235 *
+  year=2005  显著大洲对 9 对：
+    Africa vs Asia  p_adj=0.0000 *
+    Africa vs North_America  p_adj=0.0000 *
+    Asia vs Oceania  p_adj=0.0000 *
+    North_America vs Oceania  p_adj=0.0000 *
+    Asia vs Europe  p_adj=0.0000 *
+    Oceania vs South_America  p_adj=0.0000 *
+    Europe vs North_America  p_adj=0.0000 *
+    Europe vs Oceania  p_adj=0.0031 *
+    Africa vs South_America  p_adj=0.0032 *
+  year=2010  显著大洲对 8 对：
+    Africa vs North_America  p_adj=0.0000 *
+    Africa vs Asia  p_adj=0.0000 *
+    North_America vs Oceania  p_adj=0.0001 *
+    Asia vs Oceania  p_adj=0.0001 *
+    Europe vs North_America  p_adj=0.0001 *
+    Africa vs South_America  p_adj=0.0006 *
+    Oceania vs South_America  p_adj=0.0007 *
+    Asia vs Europe  p_adj=0.0034 *
+  year=2015  显著大洲对 9 对：
+    North_America vs Oceania  p_adj=0.0000 *
+    Asia vs Oceania  p_adj=0.0000 *
+    Europe vs North_America  p_adj=0.0000 *
+    Asia vs Europe  p_adj=0.0000 *
+    Oceania vs South_America  p_adj=0.0001 *
+    Africa vs Oceania  p_adj=0.0001 *
+    Europe vs Oceania  p_adj=0.0004 *
+    Africa vs North_America  p_adj=0.0021 *
+    Africa vs Asia  p_adj=0.0275 *
+  year=2020  显著大洲对 9 对：
+    North_America vs Oceania  p_adj=0.0000 *
+    Europe vs North_America  p_adj=0.0000 *
+    Asia vs Oceania  p_adj=0.0000 *
+    Africa vs North_America  p_adj=0.0003 *
+    Africa vs Oceania  p_adj=0.0006 *
+    Asia vs North_America  p_adj=0.0015 *
+    Europe vs Oceania  p_adj=0.0023 *
+    North_America vs South_America  p_adj=0.0046 *
+    Oceania vs South_America  p_adj=0.0080 *
+
+  ── GINI_3D ──
+  year=2000  显著大洲对 7 对：
+    North_America vs Oceania  p_adj=0.0001 *
+    Asia vs Oceania  p_adj=0.0003 *
+    Europe vs North_America  p_adj=0.0008 *
+    Oceania vs South_America  p_adj=0.0062 *
+    Africa vs North_America  p_adj=0.0084 *
+    Asia vs Europe  p_adj=0.0178 *
+    Europe vs Oceania  p_adj=0.0364 *
+  year=2005  显著大洲对 8 对：
+    Africa vs North_America  p_adj=0.0000 *
+    North_America vs Oceania  p_adj=0.0000 *
+    Asia vs Oceania  p_adj=0.0001 *
+    Oceania vs South_America  p_adj=0.0003 *
+    Africa vs Asia  p_adj=0.0009 *
+    Europe vs Oceania  p_adj=0.0085 *
+    Africa vs South_America  p_adj=0.0115 *
+    Europe vs North_America  p_adj=0.0321 *
+  year=2010  显著大洲对 9 对：
+    Europe vs North_America  p_adj=0.0001 *
+    Africa vs North_America  p_adj=0.0002 *
+    Africa vs South_America  p_adj=0.0052 *
+    Asia vs Europe  p_adj=0.0084 *
+    Europe vs South_America  p_adj=0.0085 *
+    Africa vs Asia  p_adj=0.0112 *
+    North_America vs Oceania  p_adj=0.0137 *
+    Oceania vs South_America  p_adj=0.0145 *
+    Asia vs Oceania  p_adj=0.0417 *
+  year=2015  显著大洲对 7 对：
+    North_America vs Oceania  p_adj=0.0001 *
+    Asia vs Oceania  p_adj=0.0005 *
+    Europe vs North_America  p_adj=0.0047 *
+    Oceania vs South_America  p_adj=0.0052 *
+    Africa vs Oceania  p_adj=0.0068 *
+    Europe vs Oceania  p_adj=0.0170 *
+    Africa vs North_America  p_adj=0.0187 *
+  year=2020  显著大洲对 5 对：
+    North_America vs Oceania  p_adj=0.0000 *
+    Asia vs Oceania  p_adj=0.0000 *
+    Africa vs Oceania  p_adj=0.0000 *
+    Europe vs Oceania  p_adj=0.0000 *
+    Oceania vs South_America  p_adj=0.0004 *

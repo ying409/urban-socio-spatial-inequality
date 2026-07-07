@@ -1,0 +1,18 @@
+============================================================
+Target: gini_3d  —  Gini-3D (3D Spatial Inequality)
+============================================================
+Samples: 300080  Features: 6
+
+Model Performance (5-fold CV)
+----------------------------------------
+  RandomForest    R²=0.9383±0.0010  RMSE=0.017295
+  LightGBM        R²=0.8603±0.0025  RMSE=0.026013
+  XGBoost         R²=0.7805±0.0032  RMSE=0.032611
+  CatBoost        R²=0.5746±0.0015  RMSE=0.045396
+
+Top-3 Features per Model (SHAP)
+----------------------------------------
+  RandomForest    Land-cover Diversity (SHDI)(0.0146) > Human Footprint Index(0.0123) > GDP per Capita(0.0100)
+  XGBoost         Land-cover Diversity (SHDI)(0.0145) > Human Footprint Index(0.0109) > Impervious Surface Ratio(0.0095)
+  LightGBM        Land-cover Diversity (SHDI)(0.0152) > Human Footprint Index(0.0116) > GDP per Capita(0.0101)
+  CatBoost        Land-cover Diversity (SHDI)(0.0118) > Human Footprint Index(0.0099) > GDP per Capita(0.0077)

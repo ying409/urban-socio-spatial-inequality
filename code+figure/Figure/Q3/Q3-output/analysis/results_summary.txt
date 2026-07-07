@@ -1,0 +1,52 @@
+============================================================
+Low-altitude Intervention Socio-spatial Differentiation
+Driver Mechanism Analysis — Summary Report
+step7b_ml_shap.py  v4
+============================================================
+
+■ Dataset Overview
+  Samples: 15962  Cities: 4707
+  Time range: 2005 – 2020
+  Target variable Y: Δ = Gini_3D - Gini_2D
+  Number of features: 9
+
+■ Feature List
+  [physical] Annual Precipitation                 Climate conditions
+  [physical] Impervious Surface Ratio             Built-up intensity
+  [physical] Land-cover Diversity (SHDI)          Land-use diversity
+  [social  ] Human Footprint Index                Human activity intensity
+  [social  ] GDP per Capita                       Wealth level
+  [social  ] Population Growth Rate               Urbanisation dynamics
+  [control ] Year Trend                           Time trend
+  [control ] Continent (Fixed Effect)             Regional fixed effect
+  [control ] City Population Size (log)           City size (log)
+
+■ Model Performance (5-fold Cross-validation)
+----------------------------------------
+  RandomForest     R²=0.0821±0.0046  RMSE=0.058630
+  CatBoost         R²=0.0501±0.0071  RMSE=0.059641
+  XGBoost          R²=0.0496±0.0075  RMSE=0.059657
+  LightGBM         R²=0.0420±0.0091  RMSE=0.059893
+
+  ★ Best model: RandomForest
+
+■ Top-3 Important Features per Model (SHAP)
+----------------------------------------
+  RandomForest     Impervious Surface Ratio(0.0039) > GDP per Capita(0.0037) > Annual Precipitation(0.0029)
+  XGBoost          Impervious Surface Ratio(0.0045) > Population Growth Rate(0.0043) > Annual Precipitation(0.0041)
+  LightGBM         Impervious Surface Ratio(0.0045) > City Population Size (log)(0.0045) > GDP per Capita(0.0044)
+  CatBoost         Impervious Surface Ratio(0.0029) > Population Growth Rate(0.0027) > GDP per Capita(0.0026)
+
+■ Output Files
+  Directory: F:\Q3-output\analysis
+  panel_data.csv               ← from step7a
+  model_comparison.csv/png     Four-model accuracy comparison
+  shap_summary_*.png           Beeswarm + importance bar chart
+  shap_dependence_*.png        Top-6 feature dependence plots
+  shap_interaction_*.png       SHAP correlation heatmap
+  shap_temporal_*.png          Temporal cross-section comparison
+  shap_temporal_values.csv     Temporal SHAP values
+  shap_continent_*.png         Continental heterogeneity
+  shap_continent_values.csv    Continental SHAP values
+  panel_data_with_shap.csv     Full dataset with SHAP values
+  results_summary.txt          This report

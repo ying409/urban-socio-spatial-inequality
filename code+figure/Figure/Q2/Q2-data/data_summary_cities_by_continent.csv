@@ -1,0 +1,31 @@
+﻿year,continent,continent_label,cities_count,global_total,pct_of_global
+2000,Africa,Africa,350,3935,8.89
+2000,Asia,Asia,1488,3935,37.81
+2000,Europe,Europe,592,3935,15.04
+2000,North_America,N. America,1218,3935,30.95
+2000,South_America,S. America,181,3935,4.6
+2000,Oceania,Oceania,86,3935,2.19
+2005,Africa,Africa,336,3954,8.5
+2005,Asia,Asia,1503,3954,38.01
+2005,Europe,Europe,604,3954,15.28
+2005,North_America,N. America,1236,3954,31.26
+2005,South_America,S. America,171,3954,4.32
+2005,Oceania,Oceania,85,3954,2.15
+2010,Africa,Africa,340,3980,8.54
+2010,Asia,Asia,1507,3980,37.86
+2010,Europe,Europe,603,3980,15.15
+2010,North_America,N. America,1241,3980,31.18
+2010,South_America,S. America,181,3980,4.55
+2010,Oceania,Oceania,89,3980,2.24
+2015,Africa,Africa,337,4025,8.37
+2015,Asia,Asia,1561,4025,38.78
+2015,Europe,Europe,597,4025,14.83
+2015,North_America,N. America,1249,4025,31.03
+2015,South_America,S. America,172,4025,4.27
+2015,Oceania,Oceania,87,4025,2.16
+2020,Africa,Africa,406,4457,9.11
+2020,Asia,Asia,1750,4457,39.26
+2020,Europe,Europe,611,4457,13.71
+2020,North_America,N. America,1408,4457,31.59
+2020,South_America,S. America,174,4457,3.9
+2020,Oceania,Oceania,89,4457,2.0
